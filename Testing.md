@@ -7,7 +7,7 @@ Files:
 1. [userController.test.js](https://github.com/CSCI-40500-Fall-2025/project-project-1/blob/e2675eba558b3f9d8dc28e6bacf8620e880a95fa/back-end/tests/controllers/userController.test.js 
 )
 
-## Frontend
+## Frontend Testing
 We are using Vitest for the frontend.
 
 Files: 
