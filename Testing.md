@@ -1,4 +1,4 @@
-For both Jest and Vitest a test harness is not needed. They automatically handle test discovery, setup, and reporting. Test files have test in them (e.g., *.test.ts or *.spec.ts). 
+For both Jest and Vitest, a test harness is not needed. They automatically handle test discovery, setup, and reporting. Test files have test in them (e.g., *.test.ts or *.spec.ts). 
 
 ## Backend Testing 
 We are using Jest for the backend.
