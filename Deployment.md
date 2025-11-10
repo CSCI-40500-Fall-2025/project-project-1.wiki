@@ -3,12 +3,12 @@
 ### Deployment Area
 [Deployments area link](https://github.com/CSCI-40500-Fall-2025/project-project-1/deployments)
 
-### Permalink to Deployment Workflow
-This deployment pipeline:
+### Permalink to Deployment
+The deployment pipeline:
 - Triggers automatically on commits to the default branch (main).
 - Runs only if CI tests pass successfully before deployment begins.
 
-Permalink: [Pipeline](https://github.com/CSCI-40500-Fall-2025/project-project-1/blob/main/.github/workflows/deploy.yml)
+Permalink: [Successful Deployment](https://github.com/CSCI-40500-Fall-2025/project-project-1/commit/b73032a5dc43a77b4926529394d065a49dc907e0#diff-28802fbf11c83a2eee09623fb192785e7ca92a3f40602a517c011b947a1822d3)
 
 ### Live Deployment
 [https://bing-bong-77845.web.app/](https://bing-bong-77845.web.app/)
