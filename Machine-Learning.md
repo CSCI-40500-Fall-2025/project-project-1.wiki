@@ -3,6 +3,7 @@ The machine learning component recommends time slots based on users' saved event
 The machine learning component exists as a Flask microservice. How it works:
 - Accepts a JSON of users' existing events
 - Extracts dates and times (hour, day of the week, etc.) from the events]
+- Determines user's preferences of days and hours based on existing events
 - Iterates hourly slots between a range and filters out time slots that overlap existing events
 - Does heuristic scoring based on preferred hours, preferred days, closeness to average hour, and weekend preference. Top N slots are returned as recommendations.
 
