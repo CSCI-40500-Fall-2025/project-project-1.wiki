@@ -17,8 +17,8 @@ Instead of the user having to choose a time slot, the product will automatically
 ### 4. Integration
 In ml-service/app.py, we define our core ML model, TimeSlotRecommender Class. It's key methods are:
 * extract_text_features(title, description): Extracts semantic features based on the title and description the user is trying to make. Some semantic features include:
-> Is it a meeting, social event, exercise, work?
-> Is it urgent?
+  * Is it a meeting, social event, exercise, work?
+  * Is it urgent?
 * predict_duration_from_history(title, description, existing_events): This method allows the model to learn from user's past events to determine the best duration to recommend for the event the user is trying to correct. It calculates word overlap similarity between current and existing events, weighs durations by similarity score, and returns weighted duration average of similar past events. 
 * score_slots(available_slots, preferences, title, description, duration_hours): Uses LogisticRegression model trained on past events to predict which time slot the user would accept. Time and day preferences are taken into account. If the user historically accepts meetings at 2 pm, there will be higher scores for 2 PM slots. The duration and semantic features from the previous methods are also taken into account. "Urgent" events might score higher for immediate/next day slots. 
 
